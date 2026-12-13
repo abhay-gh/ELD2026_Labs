@@ -28,3 +28,7 @@ Thumbs.db
 # Generated Zynq FSBL/BSP output
 **/zynq_fsbl/
 **/bsp/
+
+# Generated Zynq PS initialization documentation
+**/ps7_init.html
+
