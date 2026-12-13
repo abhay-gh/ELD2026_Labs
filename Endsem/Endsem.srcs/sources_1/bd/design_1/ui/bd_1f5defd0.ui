@@ -1,0 +1,48 @@
+{
+   "ActiveEmotionalView":"Default View",
+   "Default View_ScaleFactor":"0.628682",
+   "Default View_TopLeft":"167,-175",
+   "ExpandedHierarchyInLayout":"",
+   "guistr":"# # String gsaved with Nlview 7.0r4  2019-12-20 bk=1.5203 VDI=41 GEI=36 GUI=JA:10.0 TLS
+#  -string -flagsOSRD
+preplace port DDR -pg 1 -lvl 10 -x 2770 -y 710 -defaultsOSRD
+preplace port FIXED_IO -pg 1 -lvl 10 -x 2770 -y 740 -defaultsOSRD
+preplace inst processing_system7_0 -pg 1 -lvl 9 -x 2530 -y 760 -defaultsOSRD
+preplace inst axi_dma_0 -pg 1 -lvl 7 -x 1840 -y 470 -defaultsOSRD
+preplace inst ps7_0_axi_periph -pg 1 -lvl 5 -x 1250 -y 130 -defaultsOSRD
+preplace inst rst_ps7_0_50M -pg 1 -lvl 1 -x -110 -y 320 -defaultsOSRD
+preplace inst axi_mem_intercon -pg 1 -lvl 8 -x 2190 -y 740 -defaultsOSRD
+preplace inst xfft_0 -pg 1 -lvl 2 -x 310 -y 170 -defaultsOSRD
+preplace inst xlconstant_0 -pg 1 -lvl 1 -x -110 -y 160 -defaultsOSRD
+preplace inst xlconstant_1 -pg 1 -lvl 1 -x -110 -y 460 -defaultsOSRD
+preplace inst axis_dwidth_converter_0 -pg 1 -lvl 3 -x 650 -y 480 -defaultsOSRD
+preplace inst fft_scale_pairer_0 -pg 1 -lvl 4 -x 910 -y 780 -defaultsOSRD
+preplace inst floating_point_0 -pg 1 -lvl 5 -x 1250 -y 760 -defaultsOSRD
+preplace inst axis_dwidth_converter_1 -pg 1 -lvl 6 -x 1530 -y 730 -defaultsOSRD
+preplace netloc processing_system7_0_FCLK_CLK0 1 0 10 -300 220 80 300 530 610 770 610 1040 650 1400 650 1650 650 2010 890 2340 860 2720
+preplace netloc processing_system7_0_FCLK_RESET0_N 1 0 10 -300 590 NJ 590 NJ 590 N 590 N 590 NJ 590 N 590 NJ 590 NJ 590 2730
+preplace netloc rst_ps7_0_50M_peripheral_aresetn 1 1 7 90 360 520 600 780 600 1050 600 1410 600 1660 600 2020
+preplace netloc xlconstant_0_dout 1 1 1 NJ 160
+preplace netloc xlconstant_1_dout 1 1 1 70J 180n
+preplace netloc axi_dma_0_M_AXIS_MM2S 1 1 7 100 290 NJ 290 N 290 N 290 NJ 290 N 290 2010
+preplace netloc axi_dma_0_M_AXI_MM2S 1 7 1 2040 410n
+preplace netloc axi_dma_0_M_AXI_S2MM 1 7 1 2030 430n
+preplace netloc axi_mem_intercon_M00_AXI 1 8 1 N 740
+preplace netloc processing_system7_0_DDR 1 9 1 2750J 710n
+preplace netloc processing_system7_0_FIXED_IO 1 9 1 NJ 740
+preplace netloc processing_system7_0_M_AXI_GP0 1 4 6 1050 10 NJ 10 N 10 NJ 10 NJ 10 2740
+preplace netloc ps7_0_axi_periph_M00_AXI 1 5 2 N 130 1640
+preplace netloc xfft_0_M_AXIS_DATA 1 2 1 540 110n
+preplace netloc axis_dwidth_converter_0_M_AXIS 1 3 1 760 480n
+preplace netloc fft_scale_pairer_0_m_axis_a 1 4 1 1030 740n
+preplace netloc fft_scale_pairer_0_m_axis_b 1 4 1 1050 760n
+preplace netloc floating_point_0_M_AXIS_RESULT 1 5 1 1420 710n
+preplace netloc axis_dwidth_converter_1_M_AXIS 1 6 1 1640 440n
+levelinfo -pg 1 -320 -110 310 650 910 1250 1530 1840 2190 2530 2770
+pagesize -pg 1 -db -bbox -sgen -320 -180 2880 990
+"
+}
+{
+   "da_axi4_cnt":"3",
+   "da_ps7_cnt":"1"
+}

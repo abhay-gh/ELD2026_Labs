@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="ASCII"?>
+<sdkproject:SdkProject xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:sdkproject="http://www.xilinx.com/sdkproject" name="13_design_ila_comp" location="/home/abhay/Xilinx/ELD_Labs/13_design_ila/13_design_ila_comp" platform="/home/abhay/Xilinx/ELD_Labs/13_design_ila/design_1_wrapper_ila/export/design_1_wrapper_ila/design_1_wrapper_ila.xpfm" platformUID="xilinx:zybo-z7-10::0.0(custom)" systemProject="13_design_ila_comp_system" sysConfig="design_1_wrapper_ila" runtime="cpp" cpu="standalone_ps7_cortexa9_0" cpuInstance="ps7_cortexa9_0" os="standalone" mssSignature="f0c67d1bdee755b5571af18a7d9ede3b">
+  <configuration name="Debug" id="xilinx.gnu.armv7.exe.debug.585724309">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+    <lastBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <configuration name="Release" id="xilinx.gnu.armv7.exe.release.1780484282" dirty="true">
+    <configBuildOptions xsi:type="sdkproject:SdkOptions"/>
+  </configuration>
+  <template appTemplateName="hello_world"/>
+</sdkproject:SdkProject>

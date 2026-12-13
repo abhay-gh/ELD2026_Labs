@@ -1,0 +1,30 @@
+# Vivado generated files/directories
+**/*.cache/
+**/*.runs/
+**/*.sim/
+**/*.gen/
+**/*.hw/
+**/*.ip_user_files/
+**/.Xil/
+**/*.jou
+**/*.log
+**/*.str
+**/*.wdb
+**/*.wdf
+**/*.dcp
+**/*.rpt
+
+# Vitis / Eclipse workspace and temporary files
+**/.metadata/
+**/RemoteSystemsTempFiles/
+**/.analytics
+**/IDE.log
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+*.swp
+
+# Generated Zynq FSBL/BSP output
+**/zynq_fsbl/
+**/bsp/
