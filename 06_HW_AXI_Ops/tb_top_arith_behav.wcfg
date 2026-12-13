@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_top_arith_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="glbl" />
+            <top_module name="tb_top_arith" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="706.425 ns"></ZoomStartTime>
+      <ZoomEndTime time="1,706.426 ns"></ZoomEndTime>
+      <Cursor1Time time="853.462 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="124"></NameColumnWidth>
+      <ValueColumnWidth column_width="103"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="10" />
+   <wvobject type="logic" fp_name="/tb_top_arith/clk">
+      <obj_property name="ElementShortName">clk</obj_property>
+      <obj_property name="ObjectShortName">clk</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_top_arith/x_valid">
+      <obj_property name="ElementShortName">x_valid</obj_property>
+      <obj_property name="ObjectShortName">x_valid</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_top_arith/x">
+      <obj_property name="ElementShortName">x[31:0]</obj_property>
+      <obj_property name="ObjectShortName">x[31:0]</obj_property>
+      <obj_property name="Radix">REALRADIX</obj_property>
+      <obj_property name="radix_realType">FLOATINGPOINTRADIX</obj_property>
+      <obj_property name="radix_fractionWidth">24</obj_property>
+      <obj_property name="radix_otherWidth">8</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_top_arith/x_ready">
+      <obj_property name="ElementShortName">x_ready</obj_property>
+      <obj_property name="ObjectShortName">x_ready</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_top_arith/y_valid">
+      <obj_property name="ElementShortName">y_valid</obj_property>
+      <obj_property name="ObjectShortName">y_valid</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_top_arith/y">
+      <obj_property name="ElementShortName">y[31:0]</obj_property>
+      <obj_property name="ObjectShortName">y[31:0]</obj_property>
+      <obj_property name="Radix">REALRADIX</obj_property>
+      <obj_property name="radix_realType">FLOATINGPOINTRADIX</obj_property>
+      <obj_property name="radix_fractionWidth">24</obj_property>
+      <obj_property name="radix_otherWidth">8</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_top_arith/y_ready">
+      <obj_property name="ElementShortName">y_ready</obj_property>
+      <obj_property name="ObjectShortName">y_ready</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_top_arith/z_valid">
+      <obj_property name="ElementShortName">z_valid</obj_property>
+      <obj_property name="ObjectShortName">z_valid</obj_property>
+   </wvobject>
+   <wvobject type="logic" fp_name="/tb_top_arith/z_ready">
+      <obj_property name="ElementShortName">z_ready</obj_property>
+      <obj_property name="ObjectShortName">z_ready</obj_property>
+   </wvobject>
+   <wvobject type="array" fp_name="/tb_top_arith/z">
+      <obj_property name="ElementShortName">z[31:0]</obj_property>
+      <obj_property name="ObjectShortName">z[31:0]</obj_property>
+      <obj_property name="Radix">REALRADIX</obj_property>
+      <obj_property name="radix_realType">FLOATINGPOINTRADIX</obj_property>
+      <obj_property name="radix_fractionWidth">24</obj_property>
+      <obj_property name="radix_otherWidth">8</obj_property>
+   </wvobject>
+</wave_config>
